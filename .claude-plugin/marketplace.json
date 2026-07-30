@@ -1,0 +1,13 @@
+{
+  "name": "fix-claude-comments",
+  "description": "Single-plugin marketplace for fix-claude-comments.",
+  "owner": {
+    "name": "Kevin Batdorf"
+  },
+  "plugins": [
+    {
+      "name": "fix-claude-comments",
+      "source": "./"
+    }
+  ]
+}

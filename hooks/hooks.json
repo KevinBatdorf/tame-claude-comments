@@ -1,0 +1,17 @@
+{
+  "description": "Fixes Claude Code comments. Denies the first `git commit` that carries code changes, injecting the active comment rules as the denial reason, then allows the retry.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/fix-claude-comments.mjs\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
