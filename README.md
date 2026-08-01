@@ -1,4 +1,4 @@
-A Claude Code plugin to better manage bad, aggressive commenting from Claude. It blocks the first `git commit` of every code change, injects your comment rules as the denial reason, and lets the retry through.
+A Claude Code plugin to better manage aggressive commenting from Claude. It blocks the first `git commit` of every code change, injects your comment rules as the denial reason, and lets the retry through.
 
 Current rules are a work in progress as I use the plugin myself. Please open an issue or PR if you have suggestions.
 
