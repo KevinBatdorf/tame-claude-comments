@@ -1,6 +1,6 @@
 {
   "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
-  "name": "fix-claude-comments",
+  "name": "tame-claude-comments",
   "version": "0.1.0",
   "description": "Fixes Claude Code comments. Denies the first `git commit` that carries code changes, injecting the active comment rules as the denial reason, then allows the retry.",
   "author": {

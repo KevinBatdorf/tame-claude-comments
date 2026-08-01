@@ -7,7 +7,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/fix-claude-comments.mjs\"",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/tame-claude-comments.mjs\"",
             "timeout": 10
           }
         ]

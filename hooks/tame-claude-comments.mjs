@@ -38,7 +38,7 @@ if (!repoRoot) process.exit(0);
 const repoKey = createHash('sha1').update(repoRoot).digest('hex').slice(0, 8);
 const marker = path.join(
   os.tmpdir(),
-  `fix-claude-comments-${payload.session_id ?? 'no-session'}-${repoKey}`,
+  `tame-claude-comments-${payload.session_id ?? 'no-session'}-${repoKey}`,
 );
 
 if (fs.existsSync(marker)) {

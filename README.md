@@ -1,4 +1,4 @@
-A Claude Code plugin to fix bad, aggressive comments. It blocks the first `git commit` of every code change, injects your comment rules as the denial reason, and lets the retry through.
+A Claude Code plugin to better manage bad, aggressive commenting from Claude. It blocks the first `git commit` of every code change, injects your comment rules as the denial reason, and lets the retry through.
 
 Current rules are a work in progress as I use the plugin myself. Please open an issue or PR if you have suggestions.
 
@@ -7,8 +7,8 @@ Current rules are a work in progress as I use the plugin myself. Please open an 
 Don't trust any Claude plugins you find on GitHub. They can run arbitrary code on your machine. Only install plugins you trust. Fork this repo and update the command below to point to your fork.
 
 ```bash
-claude plugin marketplace add <your-github-username>/fix-claude-comments
-claude plugin install fix-claude-comments@fix-claude-comments
+claude plugin marketplace add <your-github-username>/tame-claude-comments
+claude plugin install tame-claude-comments@tame-claude-comments
 ```
 
 Restart the session to load it.
