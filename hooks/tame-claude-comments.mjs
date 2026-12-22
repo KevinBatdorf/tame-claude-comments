@@ -86,8 +86,10 @@ process.exit(0);
 
 // First match wins; an earlier file replaces the later ones.
 function readRules(root) {
+  const repoRules = path.join(root, '.claude', RULES_FILENAME);
   const candidates = [
-    path.join(root, '.claude', RULES_FILENAME),
+    // A cloned repo could link its rules to a private file, such as an SSH key.
+    ...(isLinked(root, repoRules) ? [] : [repoRules]),
     path.join(os.homedir(), '.claude', RULES_FILENAME),
     path.join(process.env.CLAUDE_PLUGIN_ROOT ?? '', RULES_FILENAME),
   ];
@@ -98,6 +100,14 @@ function readRules(root) {
     } catch {}
   }
   return null;
+}
+
+function isLinked(root, file) {
+  try {
+    return fs.realpathSync(file) !== path.join(fs.realpathSync(root), path.relative(root, file));
+  } catch {
+    return true;
+  }
 }
 
 // `git add … && git commit` stages nothing until it runs; porcelain is the

@@ -21,6 +21,8 @@ You may want different settings per project.
 
 First match wins. The file found replaces the others.
 
+A project's rules file is ignored if it, or its `.claude` folder, is a symlink. Otherwise a repo you clone could point it at a private file on your computer.
+
 | Location | Scope |
 | --- | --- |
 | `<repo>/.claude/comment-rules.md` | This project. |
